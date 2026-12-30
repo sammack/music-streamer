@@ -1,0 +1,36 @@
+# HIL hardware inventory
+
+Updated: 2026-12-30
+
+Status records distinguish ordered, available and missing equipment. An order does not establish receipt, validation or a production hardware decision. Quantities below are maintainer-reported.
+
+## Ordered
+
+| Qty | Item | Intended experimental role | Status |
+|---|---|---|---|
+| 1 | Raspberry Pi Zero 2 W | Linux source/coordinator and optional analogue reference with an external DAC | Ordered; receipt unconfirmed |
+| 4 | DFRobot DFR1222 FireBeetle 2 ESP32-C5 | Renderer candidates and optional theatre-network coprocessor | Ordered; receipt unconfirmed |
+| 5 | Adafruit PCM5102 DAC boards | Interchangeable line-output fixtures for nodes or the Pi | Ordered; receipt and board revision unconfirmed |
+| 1 | DFRobot DFR1145 FireBeetle 2 ESP32-S3 | Comparison against ESP32-C5 | Ordered; receipt unconfirmed |
+
+The [DFR1145 manufacturer reference](https://www.dfrobot.com/product-2836.html/) identifies an ESP32-S3-WROOM-1-N4 board with 4 MB flash and 512 KB SRAM. This is distinct from the earlier proposed 8 MB PSRAM S3 board; do not assume that candidate's memory configuration applies to the ordered part.
+
+The maintainer reports that the DFR1145 and DFR1222 share a pinout, permitting a breadboard swap. Plan a reusable DAC/power/capture fixture for the comparison, with board-specific GPIO mappings documented before use. Verify the selected header pins, supply connections and board revisions against the board references when preparing the wiring plan. Keep the same DAC, capture channel, test signal and network conditions where applicable so measured differences can be attributed to the node under test. Role allocations remain experimental proposals.
+
+## Available or previously owned
+
+| Equipment | Availability | Notes |
+|---|---|---|
+| Focusrite Scarlett Solo | Available | Two mono capture inputs; generation and microphone/line conditioning remain to confirm |
+| Behringer UMC404HD | Owned, not located | Maintainer will continue looking; four inputs fit the original capture plan |
+| USB hub and USB data cables | Available | Confirm hub supply capacity and connector compatibility during fixture design |
+| Headers and soldering supplies | Available | Maintainer can solder; no additional headers required |
+
+## Unconfirmed or deferred
+
+- Pi microSD card, micro-USB supply and OTG host adapter: ownership/order not yet confirmed.
+- Analogue capture cables/adapters: choose for the available capture interface.
+- Separate ADC/codec and oscillator: not reported as ordered; earlier deferral remains in place. Later WM8782 discussion is candidate evaluation only.
+- Programmable reset/power control, dedicated network equipment and bench mounting: design/selection pending.
+
+See the [bench plan](../hil-test-bench.md) for experiment goals and [procurement research](hil-order-draft.md) for historical candidate parts. This inventory takes precedence over older proposed BOM quantities and availability assumptions.
