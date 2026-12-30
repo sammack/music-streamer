@@ -37,7 +37,7 @@ flowchart LR
     Runner --> Artifacts[Run records and raw evidence]
 ```
 
-The development PC owns the capture interface and node USB connections. It orchestrates builds, flashing, capture and analysis. The Pi is a target/source appliance rather than the default build farm or analysis host. Treat Windows as the initial host assumption from the current workspace, subject to device/backend qualification; a Linux host can implement the same contract later. Do not install or change the user's host software during this design step.
+The development PC owns the capture interface and node USB connections. It orchestrates builds, flashing, capture and analysis. The Pi is a target/source appliance rather than the default build farm or analysis host. The maintainer now intends to dedicate an MSI PS42 laptop running Ubuntu; this supersedes the earlier Windows host assumption. Follow the [Linux setup guide](development/linux-laptop-setup.md). OS installation and device/backend qualification remain pending; the intended host does not establish G0/G2 or approve ADR-007. Do not install or change host software merely because it appears in this design proposal.
 
 The runner is a local command-line program with structured input/output. It does not require a cloud service, a particular agent provider, an HTTP server or a resident privileged agent. A future CI adapter should call the same interface after bench access is explicitly configured. Host-specific USB and audio backends remain behind the local interface.
 
@@ -176,7 +176,7 @@ Prefer one pinned ESP-IDF baseline that supports both chips, with per-board conf
 
 After implementation is authorized, verify the runner without hardware using fake adapters: duplicate requests, ambiguous identities, expired leases, cancellation, stale calibration, interrupted capture and partial artifacts. An offline analysis fixture should contain known lag/drift plus missing markers and clipping, verifying signed corrections and invalid-result handling. These would be infrastructure tests, not product conformance evidence.
 
-Then qualify the actual host driver/backend for simultaneous independent Solo input capture, fixed-rate recording and overrun reporting. A successful stereo file alone does not prove the channels have not been mixed. Record each isolated-input test. Do not assume a named audio library's default Windows backend provides the required behavior. HIL-00 cannot pass without this check.
+Then qualify the actual host driver/backend for simultaneous independent Solo input capture, fixed-rate recording and overrun reporting. A successful stereo file alone does not prove the channels have not been mixed. Record each isolated-input test. Do not assume a named audio library's default backend on Ubuntu or any other host provides the required behavior. HIL-00 cannot pass without this check.
 
 ## Review decisions and next actions
 

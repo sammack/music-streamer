@@ -6,6 +6,8 @@ Read [CONSTITUTION.md](CONSTITUTION.md), [LICENSING.md](LICENSING.md), [ROADMAP.
 
 This is an early-stage project. Do not treat plans, candidate technologies or proposed licences as approved implementation specifications.
 
+For the dedicated Ubuntu laptop or an overnight task, read the [Linux bootstrap guide](docs/development/linux-laptop-setup.md) and [overnight workflow](docs/development/overnight-agent-workflow.md) before acting. Verify the actual checkout, host, approved work order and applicable gates. Preserve a morning report with exact absolute worktree/evidence paths, including on failure. These guides do not adopt pending licences, approve ADR-007 or authorize unattended hardware operation. Delegate only when explicitly authorized; coordinator/worker/reviewer may be sequential roles.
+
 ## Working rules
 
 1. Preserve the project constitution: software freedom, cross-manufacturer interoperability, simple UX, hardware flexibility, multi-room and surround support, and local-first operation.

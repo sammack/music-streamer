@@ -21,6 +21,7 @@ The maintainer reports that the DFR1145 and DFR1222 share a pinout, permitting a
 
 | Equipment | Availability | Notes |
 |---|---|---|
+| MSI PS42 laptop: Core i7-8550U, 16 GB RAM, 256 GB SSD | Available for dedicated development, maintainer-reported | Intended Ubuntu/Codex host; installation, capture/USB qualification and overnight scheduling pending; see [setup guide](../development/linux-laptop-setup.md) |
 | Focusrite Scarlett Solo 3rd Gen | Available | Two mono capture inputs: microphone and line/instrument; input conditioning and capture calibration remain to define |
 | Behringer UMC404HD | Owned, not located | Maintainer will continue looking; four inputs fit the original capture plan |
 | USB hub and USB data cables | Available | Confirm hub supply capacity and connector compatibility during fixture design |
