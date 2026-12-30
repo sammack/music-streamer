@@ -21,14 +21,16 @@ The maintainer reports that the DFR1145 and DFR1222 share a pinout, permitting a
 
 | Equipment | Availability | Notes |
 |---|---|---|
-| Focusrite Scarlett Solo | Available | Two mono capture inputs; generation and microphone/line conditioning remain to confirm |
+| Focusrite Scarlett Solo 3rd Gen | Available | Two mono capture inputs: microphone and line/instrument; input conditioning and capture calibration remain to define |
 | Behringer UMC404HD | Owned, not located | Maintainer will continue looking; four inputs fit the original capture plan |
 | USB hub and USB data cables | Available | Confirm hub supply capacity and connector compatibility during fixture design |
 | Headers and soldering supplies | Available | Maintainer can solder; no additional headers required |
+| Pi accessories: microSD, power supply and OTG adapter | Available | Maintainer confirms the previously listed Pi accessories are covered; verify ratings and connector fit during setup |
+
+The [Solo 3rd Gen specifications](https://userguides.focusrite.com/hc/en-gb/articles/23031457381138-Scarlett-Solo-3rd-Gen-specifications) list 24-bit capture up to 192 kHz and maximum input levels at minimum gain of +9 dBu for microphone and +22 dBu for line. Plan low-level test signals initially, disable phantom power when connecting DAC outputs, and calibrate the different capture paths. Final cabling and any attenuation remain part of fixture design; no capture tests have been run.
 
 ## Unconfirmed or deferred
 
-- Pi microSD card, micro-USB supply and OTG host adapter: ownership/order not yet confirmed.
 - Analogue capture cables/adapters: choose for the available capture interface.
 - Separate ADC/codec and oscillator: not reported as ordered; earlier deferral remains in place. Later WM8782 discussion is candidate evaluation only.
 - Programmable reset/power control, dedicated network equipment and bench mounting: design/selection pending.

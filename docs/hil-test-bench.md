@@ -10,7 +10,7 @@ Status: Experimental bench plan with maintainer-confirmed orders; no hardware pe
 | DFRobot DFR1222 ESP32-C5 boards | 4 ordered | Renderer candidates and optional dedicated theatre-network coprocessor; role allocation remains proposed |
 | DFRobot DFR1145 ESP32-S3 board | 1 ordered | Comparison node; reusable breadboard/DAC fixture planned with the DFR1222 |
 | Adafruit PCM5102 DAC breakouts | 5 ordered | Line-level outputs for nodes or Pi reference; verify board revision, strapping, logic and supply requirements |
-| USB audio capture interface | 1 Scarlett Solo (available); 1 UMC404HD (owned, not located) | The maintainer will continue looking for the UMC404HD, which fits the original four-channel plan. The Solo is a two-mono-input fallback; confirm generation, input conditioning and calibration before use. No replacement purchase selected. |
+| USB audio capture interface | 1 Scarlett Solo 3rd Gen (available); 1 UMC404HD (owned, not located) | The maintainer will continue looking for the UMC404HD, which fits the original four-channel plan. The Solo is a two-mono-input fallback; define microphone/line conditioning and calibration before use. No replacement purchase selected. |
 | Powered USB hub, USB data cables, jumper wires, line cables | As required | Flashing, serial logs, power, analogue capture |
 | Configurable Wi-Fi access point | 1 | Existing router may suffice initially |
 | Optional USB dual-band Wi-Fi adapter | 1 | Compare independent radio against coprocessor |

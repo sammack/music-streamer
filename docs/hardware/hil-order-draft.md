@@ -32,7 +32,7 @@ The maintainer selected the Raspberry Pi Zero 2 W for purchase. Receipt and benc
 
 Prefer the [Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) over the [original Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) / Zero WH for the experimental source/coordinator role. Both generations have 512 MB RAM and 2.4 GHz Wi-Fi; the Zero 2 W has a quad-core 64-bit Cortex-A53 CPU, while the original Zero W is single-core. The extra CPU headroom is useful for concurrent audio streaming, logging and bench services; this is an engineering recommendation, not a measured capacity claim. Neither onboard radio supplies 5 GHz theatre networking. Zero WH is the original Zero W with a fitted GPIO header, not a Zero 2 W.
 
-For the selected Zero 2 W, add one microSD card (32 GB or larger suggested), a suitable micro-USB supply (official 5.1 V / 2.5 A supply is an option), and a micro-USB OTG host adapter compatible with the existing hub's upstream cable, unless already owned. Existing USB-C board cables do not replace these micro-USB accessories. A headless setup does not require an HDMI cable. Exact accessory SKUs remain pending.
+The maintainer confirms that Pi accessories are already covered: microSD card, power supply and OTG host adapter. Omit these from the order; check actual ratings and connector compatibility during setup. A headless setup does not require an HDMI cable.
 
 ## Pi audio input/output expansion (proposal)
 
@@ -87,13 +87,13 @@ The [WM8782 datasheet](https://www.cirrus.com/docs/ds/wm8782-datasheet.pdf) docu
 
 - Select replacement USB capture equipment and corresponding cables; the previously owned Behringer is not currently available. Use line inputs at suitable levels with phantom power disabled; consult the chosen interface manual before connection.
 - USB hub and data cables are owned. Raspberry Pi Zero 2 W is selected for purchase; receipt has not been confirmed.
-- Include the Pi's microSD card, appropriate power supply and USB OTG host adapter unless already owned; these are not included in the above subtotal.
+- Pi microSD card, power supply and USB OTG host adapter are available; no accessory purchase is needed.
 - ESP32-S3 comparison boards, a dedicated AP, second Wi-Fi adapter, logic analyser and reset/power-control hardware remain later selections. Unattended boot/reset recovery still requires infrastructure design; ordinary USB connectivity is insufficient evidence of recovery capability.
 - No amplifier, speakers, batteries or microSD module for the C5 is required by the initial streamed-I2S output experiment. The proposed PCM1808 input expansion does require the external oscillator described above. These are experimental scope choices, not product architecture decisions.
 
 ## Replacement USB capture options (proposal)
 
-Update: the maintainer has a Focusrite Scarlett Solo with two mono inputs. Reuse it for initial pairwise capture; no replacement interface is currently recommended for purchase. Generation is unconfirmed. Its microphone and line/instrument input paths need appropriate level matching and calibration; do not assume two identical line inputs. Confirm generation before specifying adapters or attenuators. Four simultaneous node/reference channels remain a later expansion. The shopping options below are retained for reference.
+Update: the maintainer has a Focusrite Scarlett Solo **3rd Gen** with two mono inputs. Reuse it for initial pairwise capture; no replacement interface is currently recommended for purchase. Its microphone and line/instrument input paths need appropriate level matching and calibration; do not assume two identical line inputs. Final adapters or attenuators remain to be specified in the wiring plan. Four simultaneous node/reference channels remain a later expansion. The shopping options below are retained for reference.
 
 Inventory clarification: the missing Behringer is specifically a **UMC404HD**. The maintainer will keep looking for it. If located, it supplies the originally planned four capture inputs; keep the Solo as the available fallback and hold replacement-interface purchases.
 
