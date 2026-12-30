@@ -8,6 +8,8 @@ Status: Proposal for maintainer review. No runner, firmware, network protocol or
 
 Turn the [ordered hardware](hardware/inventory.md) into a bench that humans and agents can operate through the same documented interface. Every experiment should produce enough evidence to repeat it, identify invalid measurements and compare alternatives. This develops the accepted direction in [ADR-005](decisions/0005-experimental-infrastructure.md); the proposed architecture is recorded in [ADR-007](decisions/0007-agent-accessible-hil.md).
 
+The [implementation plan](hil-implementation-plan.md) expands this design into milestones, review gates, verification evidence and a dependency-ordered backlog. It authorizes planning only; implementation and adoption statuses remain separate.
+
 The initial scope is line-level playback, simultaneous capture of two nodes, C5/S3 comparisons, logs and reproducible results. Separate Pi ADC/codec experiments, custom PCBs, dedicated theatre networking and production firmware are outside the first milestone. Keep the [product timing targets](requirements.md) provisional. A successful bench experiment is not a compatibility certification.
 
 ## What is established and what is proposed
@@ -193,4 +195,4 @@ Next concrete step is review of this proposal and the [wiring plan](hardware/hil
 
 Reviewed repository requirements, inventory, governing documents and vendor references linked in the wiring plan. Documentation/link checks are appropriate to this change. No physical continuity checks, power measurements, GPIO routing trials, firmware builds, capture runs, timing analyses or recovery tests have been performed. All proposed acceptance results remain unmeasured.
 
-Local review passed across 21 Markdown documents: 67 exact-case local links, 24 consistent Markdown tables, balanced code fences and Git whitespace checks. These checks establish documentation consistency only; they do not validate the proposed electrical connections, runner behavior or timing accuracy.
+At the initial design review, local checks passed across 21 Markdown documents: 67 exact-case local links, 24 consistent Markdown tables, balanced code fences and Git whitespace checks. This is a historical check snapshot; it does not validate the proposed electrical connections, runner behavior or timing accuracy.

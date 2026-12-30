@@ -16,6 +16,8 @@ Require stable device identity, an exclusive bench lease, bounded operations, ex
 
 The detailed proposal is in the [infrastructure design](../hil-infrastructure-design.md), with a [fixture/wiring plan](../hardware/hil-wiring-plan.md). Numerical gates, exact SDK/language/backend versions, operative licences and recovery hardware remain subject to review.
 
+The [implementation plan](../hil-implementation-plan.md) specifies work packages, dependencies and staged evidence. Creating or committing that plan does not change this ADR's proposed status.
+
 ## Alternatives considered
 
 | Alternative | Reason to defer |

@@ -29,6 +29,8 @@ Start with one local file/synthetic PCM source, deterministic playback on one no
 
 The [agent-accessible infrastructure design](hil-infrastructure-design.md) and [fixture/wiring plan](hardware/hil-wiring-plan.md) expand this baseline as proposals under [ADR-007](decisions/0007-agent-accessible-hil.md). They define control operations, partial automation, measurement validity and an initial experiment sequence; they are not implemented capabilities.
 
+The [complete HIL implementation plan](hil-implementation-plan.md) and [machine-readable backlog](hil/implementation-backlog.csv) define the proposed delivery order and evidence required before tasks can be marked complete.
+
 Version-control board identifiers, wiring, firmware builds, network configurations, clock/reference method, calibration, test commands and result format. Automate flashing, reset, logs, simultaneous capture and analysis; add programmatic power cycling when useful. Capture actual resource use and percentile/worst-case timing, underruns, loss, recovery and environmental conditions. Store reproducible experiment summaries and distinguish simulation results from measured hardware results.
 
 ## Reference documentation

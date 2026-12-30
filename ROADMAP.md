@@ -45,4 +45,6 @@ The immediate priority is designing the agent-accessible hardware-in-the-loop te
 
 A first [infrastructure design](docs/hil-infrastructure-design.md) and [wiring plan](docs/hardware/hil-wiring-plan.md) are now drafted for review under proposed [ADR-007](docs/decisions/0007-agent-accessible-hil.md). Confirmed hardware orders are recorded in the [inventory](docs/hardware/inventory.md); receipt, fixture validation and measurements remain pending.
 
+The [HIL implementation plan](docs/hil-implementation-plan.md) provides the full proposed work breakdown and dependency backlog. Begin with explicit design/host review and operative implementation licences, then deliver offline infrastructure, capture qualification, single-node output, two-node experiments and C5/S3 comparison. Hardware recovery, four-channel expansion and physical CI are separate optional milestones; no implementation is complete yet.
+
 Define measurable functional and non-functional requirements, including synchronization, latency, reliability, recovery, security, onboarding, channel layouts and supported capabilities. Resolve actual licensing terms before implementation/design releases. Specify the initial virtual-node experiment and evaluate technology choices only against requirements.

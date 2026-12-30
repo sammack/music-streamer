@@ -1,0 +1,29 @@
+id,milestone,title,depends_on,entry_gates,establishes_gates,owner_role,hardware_required,optional,status,evidence_required
+W00,M0,Review infrastructure architecture and host scope,,,G0,maintainer,none,false,planned,Approved ADR-007 revision and scoped decisions
+W01,M0,Approve implementation licences and boundaries,W00,G0,G1,maintainer,none,false,planned,Operative licence texts notices and dependency rights record
+W02,M0,Qualify host environment and select backend,W00;W01,G0;G1,G2,bench-developer,Solo,false,planned,Host driver backend version and storage qualification record
+W03,M1,Define schemas profiles and examples,W00;W01,G0;G1,,bench-developer,none,false,planned,Valid and invalid schema cases and redacted examples
+W04,M1,Implement immutable evidence storage,W03,G0;G1,,bench-developer,none,false,planned,Interrupted writer corruption disk and path-boundary tests
+W05,M1,Implement leases fencing and restart reconciliation,W04,G0;G1,,bench-developer,none,false,planned,Multi-process exclusion expired-owner and restart tests
+W06,M1,Implement operation router and fake adapters,W03;W04;W05,G0;G1,,bench-developer,none,false,planned,All operation envelopes idempotency cancellation and fake-run tests
+W07,M1,Implement synthetic signals and offline analysis,W03;W04,G0;G1,,measurement-developer,none,false,planned,Known lag drift polarity clipping and missing-marker fixtures
+W08,M2,Implement independent Solo capture adapter,W02;W04;W06,G0;G1;G2,,bench-developer,Solo,false,planned,Independent channels actual settings and acquisition-failure evidence
+W09,M2,Receive hardware and qualify fixture wiring,W00,G0,G3,operator,delivered-nodes-and-DACs,false,planned,As-built revisions continuity power and GPIO readiness record
+W10,M2,Implement calibration and qualify HIL-00,W07;W08,G0;G1;G2;G3,G4,measurement-developer,Solo-and-reviewed-capture-cables,false,planned,Split-signal captures signed correction applicability and uncertainty
+W11,M3,Establish reproducible C5 and S3 builds,W01;W03,G0;G1,,firmware-developer,none,false,planned,Pinned both-target build records and image hashes
+W12,M3,Implement bounded node control and watchdog,W11,G0;G1,,firmware-developer,none,false,planned,Parser state transition identity cancellation and watchdog tests
+W13,M3,Implement deterministic local I2S output,W09;W12,G0;G1;G3,,firmware-developer,renderer-and-DAC,false,planned,Channel format scale frame and underrun evidence
+W14,M3,Implement USB flash reset and logs,W06;W09;W12,G0;G1;G3,,bench-developer,delivered-nodes,false,planned,Wrong-chip ambiguity re-enumeration flash verification and log-ownership tests
+W15,M3,Qualify single-node HIL-01,W10;W13;W14,G3;G4,,bench-developer,one-renderer-DAC-and-Solo,false,planned,Five proposed 60-second cold-start bundles and limitations
+W16,M4,Prepare reproducible Pi source appliance,W00;W01,G0;G1,,bench-developer,Pi-and-accessories,false,planned,Image setup SSH identity supervised job and reconnect records
+W17,M4,Specify experimental framing and implement Pi source,W03;W07;W16,G0;G1,G5,bench-developer,Pi,false,planned,Reviewed framing vectors sample preservation and bounded traffic tests
+W18,M4,Implement bounded network receiver and metrics,W13;W17,G0;G1;G3;G5,,firmware-developer,renderer-and-DAC,false,planned,Fragmentation backpressure memory-limit disconnect and counter evidence
+W19,M4,Integrate lifecycle and two-node HIL-02,W06;W08;W14;W15;W16;W17;W18,G3;G4;G5,,bench-developer,two-renderers-DACs-Pi-and-Solo,false,planned,Capture-ready ordering cancellation cleanup and baseline run bundle
+W20,M4,Implement sweeps replay and comparative reporting,W07;W10;W19,G4;G5,,measurement-developer,two-renderers-DACs-Pi-and-Solo,false,planned,Repeated run distributions offline replay and raw-data immutability
+W21,M5,Perform matched C5 S3 comparison HIL-03,W09;W20,G3;G4;G5,,measurement-developer,C5-S3-shared-fixture-and-Solo,false,planned,Alternating matched 2.4-GHz runs with confounders disclosed
+W22,M5,Qualify faults and recovery HIL-04,W05;W19,G3;G4;G5,,bench-developer,initial-physical-bench,false,planned,Fault detection recovery manual blockers and partial evidence matrix
+W23,M5,Perform longer-run drift and resource HIL-05,W20;W21;W22,G4;G5,,measurement-developer,initial-physical-bench,false,planned,Proposed 30-minute bundles resource trends and bounded conclusions
+W24,EXT,Qualify four-input capture expansion,W10;W19,G3;G4,,measurement-developer,UMC404HD-or-reviewed-equivalent,true,planned,Four independent channels fresh calibration and multi-node run
+W25,EXT,Add programmable hardware recovery,W09;W22,G3;G6,,hardware-developer,approved-recovery-hardware,true,planned,Power removal backfeed hung-device and bounded recovery evidence
+W26,EXT,Finalize CI replay and optional physical scheduling,W06;W20;W22,G0;G1;G6,,bench-developer,optional-private-bench,true,planned,Offline workflow and separately approved physical access qualification
+W27,M6,Deliver initial usable bench handover,W15;W20;W21;W22;W23,G0;G1;G2;G3;G4;G5,,maintainer-and-operator,initial-physical-bench,false,planned,Clean-environment replay physical reproduction and capability dossier

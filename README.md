@@ -17,6 +17,7 @@ The platform is being developed from the ground up, using established operating 
 - [Product requirements](docs/requirements.md) — initial accepted capabilities and targets.
 - [HIL test bench](docs/hil-test-bench.md) — initial experiments and candidate equipment.
 - [HIL infrastructure design](docs/hil-infrastructure-design.md) — proposed agent controls, measurement procedure and review decisions.
+- [HIL implementation plan](docs/hil-implementation-plan.md) — milestones, dependencies, review gates and acceptance evidence.
 - [Decision records](docs/decisions/README.md) — accepted decisions and pending choices.
 - [Foundation review](docs/foundation-review.md) — import verification, outstanding decisions and the next priority.
 
