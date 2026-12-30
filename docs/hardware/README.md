@@ -6,6 +6,8 @@ Keep hardware documentation alongside the [HIL bench plan](../hil-test-bench.md)
 
 The [HIL inventory](inventory.md) records confirmed orders and available/missing equipment. The [DigiKey HIL procurement research](hil-order-draft.md) retains candidate parts and unresolved cable/host dependencies; older proposals do not override the inventory.
 
+The [fixture/wiring plan](hil-wiring-plan.md) and [infrastructure design](../hil-infrastructure-design.md) are review proposals; actual board revisions, power budgets and capture calibration are not yet verified.
+
 | Document | Publisher | Version | Local copy |
 |---|---|---|---|
 | ESP32-C5-WROOM-1 / ESP32-C5-WROOM-1U module datasheet | Espressif Systems | 1.0 | [PDF](datasheets/espressif-esp32-c5-wroom-1-1u-v1.0.pdf) |

@@ -10,5 +10,6 @@ This directory records the context, decision and consequences of material archit
 | [ADR-004](0004-distributed-roles.md) | Distributed roles and renderer-only nodes | Accepted in principle |
 | [ADR-005](0005-experimental-infrastructure.md) | First-principles experiments and early HIL | Accepted direction |
 | [ADR-006](0006-home-theatre-networking.md) | Optional dedicated theatre networking | Accepted direction; implementation pending |
+| [ADR-007](0007-agent-accessible-hil.md) | Agent-accessible HIL runner and evidence model | Proposed; approval pending |
 
 Future decisions: actual software, documentation and hardware licences; contribution terms; protocol governance and compatibility certification; technology selection; system architecture; requirements and verification thresholds.

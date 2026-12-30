@@ -16,6 +16,7 @@ The platform is being developed from the ground up, using established operating 
 - [Product direction and roadmap](ROADMAP.md) — initial scope, architecture proposals and milestones.
 - [Product requirements](docs/requirements.md) — initial accepted capabilities and targets.
 - [HIL test bench](docs/hil-test-bench.md) — initial experiments and candidate equipment.
+- [HIL infrastructure design](docs/hil-infrastructure-design.md) — proposed agent controls, measurement procedure and review decisions.
 - [Decision records](docs/decisions/README.md) — accepted decisions and pending choices.
 - [Foundation review](docs/foundation-review.md) — import verification, outstanding decisions and the next priority.
 

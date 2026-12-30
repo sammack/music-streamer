@@ -43,4 +43,6 @@ Develop virtual and physical tests in parallel. Design from requirements and eva
 
 The immediate priority is designing the agent-accessible hardware-in-the-loop test infrastructure. Define the bench control interface, physical inventory and wiring, capture/calibration method, experiment lifecycle and reproducible result format before implementation. The [initial bench plan](docs/hil-test-bench.md) remains a proposal; equipment and technology choices are not approved by this priority. See the [foundation review](docs/foundation-review.md) for outstanding decisions.
 
+A first [infrastructure design](docs/hil-infrastructure-design.md) and [wiring plan](docs/hardware/hil-wiring-plan.md) are now drafted for review under proposed [ADR-007](docs/decisions/0007-agent-accessible-hil.md). Confirmed hardware orders are recorded in the [inventory](docs/hardware/inventory.md); receipt, fixture validation and measurements remain pending.
+
 Define measurable functional and non-functional requirements, including synchronization, latency, reliability, recovery, security, onboarding, channel layouts and supported capabilities. Resolve actual licensing terms before implementation/design releases. Specify the initial virtual-node experiment and evaluate technology choices only against requirements.
