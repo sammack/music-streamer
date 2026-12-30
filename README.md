@@ -1,1 +1,26 @@
 # music-streamer
+
+An open, interoperable, distributed audio platform: free and open-source software, public protocols, and a family of repairable, source-available reference hardware products.
+
+The goal is to make whole-home audio and surround sound easy to use without locking listeners into one manufacturer, application, account, or cloud service. Independent developers and manufacturers should be able to build compatible products, including proprietary ones.
+
+The platform is being developed from the ground up, using established operating systems, libraries and hardware where appropriate, with agentic engineering as a first-class design requirement.
+
+**Status:** Project foundation. No production implementation or compatibility certification is available yet.
+
+## Project documents
+
+- [Project constitution](CONSTITUTION.md) — governing principles and priorities.
+- [Licensing policy](LICENSING.md) — intended licensing boundaries; specific licences are pending.
+- [Agent instructions](AGENTS.md) — how humans and agents work on this repository.
+- [Product direction and roadmap](ROADMAP.md) — initial scope, architecture proposals and milestones.
+- [Product requirements](docs/requirements.md) — initial accepted capabilities and targets.
+- [HIL test bench](docs/hil-test-bench.md) — initial experiments and candidate equipment.
+- [Decision records](docs/decisions/README.md) — accepted decisions and pending choices.
+- [Foundation review](docs/foundation-review.md) — import verification, outstanding decisions and the next priority.
+
+## Licensing
+
+The intended software and protocol ecosystem is open to commercial and non-commercial participation. Complete first-party product designs are intended to be source-available for personal building and modification, with commercial reproduction requiring permission. Independent compatible product designs are welcome.
+
+The licensing policy documents intent, not an operative licence grant. Applicable licence texts and notices must be approved before releasing implementation files.

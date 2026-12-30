@@ -1,0 +1,46 @@
+# Product direction and roadmap
+
+Status: Initial planning baseline; proposed delivery sequence. No dates or technology selections are committed.
+
+## Requirements established
+
+- Free and open-source platform software with independently implementable public protocols.
+- Ordinary consumer-friendly local onboarding and operation; no mandatory account, subscription or vendor cloud.
+- Cross-manufacturer interoperability for shared standardized capabilities; proprietary independent products may participate.
+- Multiple independently controlled rooms and synchronized multi-room playback.
+- Surround sound as an architectural requirement, including separate channel routing, calibration and source-to-speaker latency/lip-sync considerations.
+- Hardware flexibility, without unnecessary degradation of audio quality in software.
+- Public source-available complete reference hardware designs for DIY use, with commercial reproduction separately licensed.
+- Agent-native development across software, electronics, firmware and mechanical engineering.
+
+## Architecture proposals to evaluate
+
+A logical **node** is a physical rendering device with one or more outputs; a **zone** is a listening system (standalone speaker, stereo pair, or surround system); a **group** is multiple zones playing synchronized content. These terms are proposed, not yet normative protocol definitions.
+
+Separate controller/UI, discovery and control, audio transport/clock synchronization, audio rendering and hardware interfaces. Investigate distributed coordination without a mandatory central server. Keep the transport channel- and topology-agnostic and evaluate buffered music and low-latency television modes. Open multichannel PCM is a candidate internal representation; proprietary codec support is not a core dependency. Target capability negotiation rather than requiring all devices to support the same outputs, formats, DSP or latency modes.
+
+The core architecture and implementation should be our own, while reusing established operating systems, codecs, cryptography, libraries and drivers where appropriate. Candidate processor, language, transport, synchronization, PCB tooling and application stacks require separate evaluation and decisions.
+
+## Proposed sequence
+
+| Phase | Outcome |
+|---|---|
+| 0. Foundation | Constitution, governance, licensing decisions, requirements, architecture exploration, repository structure, verification strategy and tooling |
+| 0a. Experimental infrastructure (parallel) | Establish automated HIL bench using commodity boards and a multichannel interface; compare transport, clock and network candidates |
+| 1. Virtual platform | Simulated multi-node discovery, transport, playback, synchronization and observable tests on development computers |
+| 2. Physical prototype | Development boards and DACs; measure audio integrity, synchronization and network reliability |
+| 3. Music experience | Room/group control, queues, playback, provisioning, controller UI and persistence |
+| 4. Custom reference hardware | Network streamer as a candidate first product; design, build, test and manufacturing validation |
+| 5. Expand ecosystem | Surround/TV modes, additional hardware, integrations, updates, extensions and public conformance tests |
+
+Surround requirements and interoperability must guide early design, even when complete implementations are delivered later.
+
+## Experimental approach
+
+Develop virtual and physical tests in parallel. Design from requirements and evaluate alternatives, including original audio transport and timing algorithms, against existing standards. See [HIL test bench](docs/hil-test-bench.md) and [requirements](docs/requirements.md).
+
+## Next work
+
+The immediate priority is designing the agent-accessible hardware-in-the-loop test infrastructure. Define the bench control interface, physical inventory and wiring, capture/calibration method, experiment lifecycle and reproducible result format before implementation. The [initial bench plan](docs/hil-test-bench.md) remains a proposal; equipment and technology choices are not approved by this priority. See the [foundation review](docs/foundation-review.md) for outstanding decisions.
+
+Define measurable functional and non-functional requirements, including synchronization, latency, reliability, recovery, security, onboarding, channel layouts and supported capabilities. Resolve actual licensing terms before implementation/design releases. Specify the initial virtual-node experiment and evaluate technology choices only against requirements.
