@@ -1,6 +1,6 @@
 # Linux laptop bootstrap for development agents
 
-Status: Maintainer requested this setup and overnight workflow documentation. Ubuntu/Codex installation will be performed by the maintainer. Host qualification, task permissions and HIL implementation gates remain open. This guide does not approve ADR-007 or adopt any implementation licence.
+Status: Maintainer requested this setup and overnight workflow documentation. Ubuntu, Git and GitHub CLI are now reported installed; exact versions and Codex readiness require inspection. Host qualification, task permissions and HIL implementation gates remain open. This guide does not approve ADR-007 or adopt any implementation licence.
 
 ## Read this on the new machine
 
@@ -18,8 +18,9 @@ First inspect the actual machine and repository, then report the next eligible a
 | Item | Maintainer-confirmed information or status |
 |---|---|
 | Dedicated laptop | MSI PS42; Intel Core i7-8550U; 16 GB RAM; 256 GB SSD |
-| Operating system | Maintainer intends to install Ubuntu; exact release/kernel not yet recorded |
-| Agent client | Maintainer intends to install Codex; ChatGPT Plus account available |
+| Operating system | Ubuntu installed, maintainer-reported; exact release/kernel not yet recorded |
+| Agent client | Codex readiness to inspect; Plus account available; Git and GitHub CLI installed, maintainer-reported |
+| Remote arrangement | Phone/Mac through the always-on Windows desktop, then home-LAN SSH to Ubuntu; end-to-end verification pending |
 | Work cadence | Overnight progress is sufficient; throughput is not the priority |
 | Physical equipment | Use the inventory; ordered does not mean received or connected |
 | Current readiness | Linux capture, board flashing, unattended recovery and overnight scheduling have not been tested |
@@ -28,7 +29,7 @@ Use the laptop for development, USB device control, capture and analysis. The Pi
 
 ## 1. Prepare Ubuntu and the checkout
 
-The maintainer handles OS installation, disk/partition choices and Codex installation. Back up existing laptop data before installation. Use a supported Ubuntu LTS release and record the exact installed release and image provenance. Do not reinstall, repartition or change firmware from an agent bootstrap session.
+The maintainer has installed Ubuntu. Record the exact installed release and image provenance where known; do not reinstall, repartition or change firmware. For Codex/SSH setup and remote access, follow the [Windows-to-Linux setup guide](windows-to-linux-remote-setup.md). Its execution prompt provides the bounded setup request for the Ubuntu agent; Windows and phone actions remain a separate handoff.
 
 After installation, inspect available tools before proposing missing packages. A minimal suggested package set is `git`, `ca-certificates`, `curl`, `build-essential`, `python3`, `python3-venv`, `python3-pip`, `alsa-utils`, `usbutils`, `pciutils` and `tmux`. Install only needed packages under the maintainer's host-setup authorization; record their actual versions. Do not install ESP-IDF, extra drivers, audio bindings or a large agent framework speculatively. Choose those against W02/W11 and applicable licences.
 
@@ -62,7 +63,7 @@ Inspect `codex --version`, `codex --help`, `codex exec --help` and `codex login 
 
 Read the current official [CLI setup](https://learn.chatgpt.com/docs/cli), [authentication guide](https://learn.chatgpt.com/docs/auth?surface=cli), [non-interactive guide](https://learn.chatgpt.com/docs/non-interactive-mode) and [plan usage guidance](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) if installed behavior differs. Record the client version used for each overnight run. Verify CLI options locally before using examples below; flags can change.
 
-Keep host and project settings distinct. Inspect applicable Codex configuration, rules, skills and MCP servers without printing secrets. Repository guidance is instruction, not an OS sandbox. Use workspace-scoped writes and normal user permissions. Do not disable sandboxing, grant passwordless sudo, open network services, install unreviewed hooks/MCP servers or register the laptop as a public self-hosted CI runner to avoid an approval prompt. Record any additional local writable roots needed for worktrees, reports or artifacts and qualify those permissions in daylight.
+Keep host and project settings distinct. Inspect applicable Codex configuration, rules, skills and MCP servers without printing secrets. Repository guidance is instruction, not an OS sandbox. Use workspace-scoped writes and normal user permissions. Do not disable sandboxing, grant passwordless sudo, install unreviewed hooks/MCP servers or register the laptop as a public self-hosted CI runner to avoid an approval prompt. Network services require an authorized scope, such as the narrow LAN SSH setup in the remote guide; never expose Codex directly. Record any additional local writable roots needed for worktrees, reports or artifacts and qualify those permissions in daylight.
 
 First run Codex interactively in the checkout. A suitable initial prompt is:
 

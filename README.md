@@ -14,6 +14,7 @@ The platform is being developed from the ground up, using established operating 
 - [Licensing policy](LICENSING.md) — intended licensing boundaries; specific licences are pending.
 - [Agent instructions](AGENTS.md) — how humans and agents work on this repository.
 - [Linux laptop setup](docs/development/linux-laptop-setup.md) — bootstrap instructions for the dedicated MSI PS42 Ubuntu host and a fresh agent session.
+- [Windows-to-Linux remote setup](docs/development/windows-to-linux-remote-setup.md) — agent-executable Ubuntu steps, LAN SSH and phone/Mac handoff through the Windows desktop.
 - [Overnight agent workflow](docs/development/overnight-agent-workflow.md) — bounded tasks, approval gates, recovery and morning-report templates.
 - [Product direction and roadmap](ROADMAP.md) — initial scope, architecture proposals and milestones.
 - [Product requirements](docs/requirements.md) — initial accepted capabilities and targets.

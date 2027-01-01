@@ -10,6 +10,8 @@ For the dedicated Ubuntu laptop or an overnight task, read the [Linux bootstrap 
 
 ## Working rules
 
+For phone/Mac access through the Windows desktop to Ubuntu, follow the [remote setup guide](docs/development/windows-to-linux-remote-setup.md). Execute host changes only under a current setup request; distinguish Ubuntu checks from Windows/phone checks and preserve pending verification.
+
 1. Preserve the project constitution: software freedom, cross-manufacturer interoperability, simple UX, hardware flexibility, multi-room and surround support, and local-first operation.
 2. Check existing requirements and decisions before changing interfaces or architecture. Identify assumptions and unresolved requirements explicitly.
 3. Use small reviewable changes. Write or update an ADR for material decisions; identify the rationale, alternatives, consequences and verification plan. Obtain human approval for significant architectural changes, licensing, security-sensitive decisions and hardware manufacturing releases.
