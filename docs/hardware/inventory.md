@@ -1,6 +1,6 @@
 # HIL hardware inventory
 
-Updated: 2026-12-30
+Updated: 2027-01-01
 
 Status records distinguish ordered, available and missing equipment. An order does not establish receipt, validation or a production hardware decision. Quantities below are maintainer-reported.
 
@@ -9,13 +9,17 @@ Status records distinguish ordered, available and missing equipment. An order do
 | Qty | Item | Intended experimental role | Status |
 |---|---|---|---|
 | 1 | Raspberry Pi Zero 2 W | Linux source/coordinator and optional analogue reference with an external DAC | Ordered; receipt unconfirmed |
-| 4 | DFRobot DFR1222 FireBeetle 2 ESP32-C5 | Renderer candidates and optional theatre-network coprocessor | Ordered; receipt unconfirmed |
+| 4 | DFRobot DFR1222 FireBeetle 2 ESP32-C5 | Renderer candidates and optional theatre-network coprocessor | One ESP32-C5 available and USB-probed; expected PCB SKU/revision and remaining receipt unconfirmed |
 | 5 | Adafruit PCM5102 DAC boards | Interchangeable line-output fixtures for nodes or the Pi | Ordered; receipt and board revision unconfirmed |
 | 1 | DFRobot DFR1145 FireBeetle 2 ESP32-S3 | Comparison against ESP32-C5 | Ordered; receipt unconfirmed |
 
 The [DFR1145 manufacturer reference](https://www.dfrobot.com/product-2836.html/) identifies an ESP32-S3-WROOM-1-N4 board with 4 MB flash and 512 KB SRAM. This is distinct from the earlier proposed 8 MB PSRAM S3 board; do not assume that candidate's memory configuration applies to the ordered part.
 
 The maintainer reports that the DFR1145 and DFR1222 share a pinout, permitting a breadboard swap. Plan a reusable DAC/power/capture fixture for the comparison, with board-specific GPIO mappings documented before use. Verify the selected header pins, supply connections and board revisions against the board references when preparing the wiring plan. Keep the same DAC, capture channel, test signal and network conditions where applicable so measured differences can be attributed to the node under test. Role allocations remain experimental proposals.
+
+## First connected C5
+
+The maintainer connected one ESP32-C5 to Windows by USB-C with no DAC wired. A USB/ROM probe identified an ESP32-C5 revision 1.0 with 4 MiB flash, using the Espressif USB Serial/JTAG interface on COM11 at observation time. The expected ordered board is a DFR1222; its physical PCB revision/SKU has not been visually verified. Other ordered quantities are not treated as received. See the [Windows USB smoke-test record](../hil/results/2027-01-01-windows-c5-usb-smoke.md) for actual build/flash/runtime evidence and limitations. This is not a wired audio fixture or a passed HIL calibration.
 
 ## Available or previously owned
 

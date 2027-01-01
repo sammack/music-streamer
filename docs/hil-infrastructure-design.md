@@ -2,7 +2,7 @@
 
 Date: 2026-12-30
 
-Status: Proposal for maintainer review. No runner, firmware, network protocol or hardware setup has been implemented or tested. This document does not approve a product architecture, toolchain or numerical product requirement.
+Status: Proposal for maintainer review. No project runner, firmware or network protocol has been implemented or tested. A separate [Windows USB vendor-example smoke test](hil/results/2027-01-01-windows-c5-usb-smoke.md) records preliminary board bring-up; the proposed wired audio bench remains unqualified. This document does not approve a product architecture, toolchain or numerical product requirement.
 
 ## Purpose and boundaries
 

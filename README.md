@@ -21,6 +21,7 @@ The platform is being developed from the ground up, using established operating 
 - [HIL test bench](docs/hil-test-bench.md) — initial experiments and candidate equipment.
 - [HIL infrastructure design](docs/hil-infrastructure-design.md) — proposed agent controls, measurement procedure and review decisions.
 - [HIL implementation plan](docs/hil-implementation-plan.md) — milestones, dependencies, review gates and acceptance evidence.
+- [First Windows C5 USB smoke test](docs/hil/results/2027-01-01-windows-c5-usb-smoke.md) — observed board identity and vendor-example bring-up, without DAC wiring or audio qualification.
 - [Decision records](docs/decisions/README.md) — accepted decisions and pending choices.
 - [Foundation review](docs/foundation-review.md) — import verification, outstanding decisions and the next priority.
 
