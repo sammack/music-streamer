@@ -173,7 +173,9 @@ RTP defines media sequence/timestamp and RTCP reporting conventions; its scope d
 
 Packet/block duration, MTU budget and security overhead are experiment inputs. At the initial PCM profile, 240 frames span 5 ms and carry 960 payload bytes. The same duration for eight packed 24-bit channels carries 5,760 bytes; it cannot simply inherit a small stereo datagram layout. Propose an explicit application datagram-size cap, derive whole-frame chunk sizes and qualify actual path MTU. Do not rely on IP fragmentation or assume a TCP segment/read matches one media block.
 
-No custom cryptography, new authentication scheme or cryptanalytic research is part of these experiments. Pairing, authorization, replay protection and lifecycle handling require a separate reviewed security design using established libraries. A successful isolated plaintext bench stream is not deployable product security evidence.
+Accepted [ADR-009](decisions/0009-private-network-playback-access.md) allows ordinary playback control by default on the designated private installation network, while separating administration. It does not require per-controller enrollment or universal media confidentiality. A coordinator's playback authority does not grant administrative/code-execution authority. Exact media integrity/replay, administrative authentication and optional confidentiality mechanisms still require a reviewed design using established libraries.
+
+The [security proposal](security-design.md) addresses device compromise/network footholds independently of audible-content secrecy. No custom cryptography, new authentication scheme or cryptanalytic research is part of these experiments. A successful isolated plaintext bench stream is not deployable product security evidence or permission to expose administrative operations.
 
 ## Decisions required before a normative specification
 

@@ -20,6 +20,7 @@ The platform is being developed from the ground up, using established operating 
 - [Product requirements](docs/requirements.md) — initial accepted capabilities and targets.
 - [Audio streaming design proposal](docs/audio-streaming-design.md) — coordinator-owned logical time, mixed renderer correction, and distinct buffered/live delivery protocols under review.
 - [Streaming experiment matrix](docs/audio-streaming-experiments.md) — planned offline, virtual and later physical comparisons; no results or transport selection yet.
+- [Device security proposal](docs/security-design.md) — protect devices/network access while preserving accepted private-network playback defaults in ADR-009.
 - [HIL test bench](docs/hil-test-bench.md) — initial experiments and candidate equipment.
 - [HIL infrastructure design](docs/hil-infrastructure-design.md) — proposed agent controls, measurement procedure and review decisions.
 - [HIL implementation plan](docs/hil-implementation-plan.md) — milestones, dependencies, review gates and acceptance evidence.

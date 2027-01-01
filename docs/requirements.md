@@ -1,6 +1,6 @@
 # Initial product requirements
 
-Status: Planning baseline. The product principles and source priorities are accepted; detailed playback behavior and numerical thresholds are proposals pending verification and approval.
+Status: Planning baseline. Product principles, source priorities and the private-network access direction in ADR-009 are accepted; remaining detailed playback behavior, security mechanisms and numerical thresholds are proposals pending verification and approval.
 
 ## Sources
 
@@ -20,6 +20,12 @@ Separate source acquisition from rendering. Any compatible source should be rout
 ## Playback and controls (proposed detailed requirements)
 
 Independent and synchronized rooms; dynamic grouping and ungrouping; play, pause, seek, skip, shuffle, repeat, queues, playlists, gapless playback, optional crossfade. Individual and group volume, preserve relative room volumes, mute, maximum volume and capability-dependent DSP. Multiple controllers, playback continuing when a controller disconnects, system-owned queues and playback state, public controls available to third parties.
+
+## Local access and security
+
+Accepted direction under [ADR-009](decisions/0009-private-network-playback-access.md): ordinary playback/discovery/control is available by default to clients on the designated private installation network without platform accounts or individual controller enrollment. Administration requires additional authority. Network designation is part of setup, not inferred solely from a private IP address. Restricted playback policy may be selected by the owner for other environments. Ordinary audible speaker media is not universally treated as confidential; exact media/admin security mechanisms remain pending.
+
+Protecting devices and the surrounding network is distinct from hiding audio. The [security proposal](security-design.md) covers interface separation, robust input handling, source-fetch boundaries, privilege, credentials, updates and provenance; those controls remain to be reviewed and implemented. Open source/local-first operation supports visibility and maintenance but is not a security audit result.
 
 ## Architecture and networking
 
