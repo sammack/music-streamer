@@ -11,5 +11,6 @@ This directory records the context, decision and consequences of material archit
 | [ADR-005](0005-experimental-infrastructure.md) | First-principles experiments and early HIL | Accepted direction |
 | [ADR-006](0006-home-theatre-networking.md) | Optional dedicated theatre networking | Accepted direction; implementation pending |
 | [ADR-007](0007-agent-accessible-hil.md) | Agent-accessible HIL runner and evidence model | Proposed; approval pending |
+| [ADR-008](0008-audio-streaming-experiments.md) | Shared logical playback timeline and distinct media-delivery experiments | Proposed; approval pending; includes ADR-006 clarification |
 
 Future decisions: actual software, documentation and hardware licences; contribution terms; protocol governance and compatibility certification; technology selection; system architecture; requirements and verification thresholds.

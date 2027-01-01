@@ -33,3 +33,7 @@ Support renderer-only low-cost devices, independent full-featured devices, optio
 | Inter-speaker timing error | Below 1 ms | Ideally below 100 us |
 
 Establish precise measurement boundaries, percentile/max thresholds, network conditions, duration, loss and recovery criteria before approval. Theatre requires an end-to-end latency budget including input/decoding, DSP and DAC. Distinguish synchronization error from absolute latency. Validate experimentally.
+
+The proposed [streaming design](audio-streaming-design.md) and [experiment matrix](audio-streaming-experiments.md) explore these requirements without adopting a product protocol or converting the hypotheses above into acceptance criteria. See proposed [ADR-008](decisions/0008-audio-streaming-experiments.md).
+
+The clocking discussion distinguishes shared logical time from renderer sample clocks, permits mixed clock-trim/resampling implementations subject to testing, and considers separate buffered/live media protocols. Synchronization tolerances must be defined by listening topology as well as delivery profile: buffered music can feed a tightly aligned stereo pair. These ideas do not impose sample-edge coincidence for ordinary multi-room playback or revise the provisional numbers above. The coordinator role is explicit; clock algorithms, handover and output-timing guarantees remain to specify.

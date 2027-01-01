@@ -18,6 +18,8 @@ The platform is being developed from the ground up, using established operating 
 - [Overnight agent workflow](docs/development/overnight-agent-workflow.md) — bounded tasks, approval gates, recovery and morning-report templates.
 - [Product direction and roadmap](ROADMAP.md) — initial scope, architecture proposals and milestones.
 - [Product requirements](docs/requirements.md) — initial accepted capabilities and targets.
+- [Audio streaming design proposal](docs/audio-streaming-design.md) — coordinator-owned logical time, mixed renderer correction, and distinct buffered/live delivery protocols under review.
+- [Streaming experiment matrix](docs/audio-streaming-experiments.md) — planned offline, virtual and later physical comparisons; no results or transport selection yet.
 - [HIL test bench](docs/hil-test-bench.md) — initial experiments and candidate equipment.
 - [HIL infrastructure design](docs/hil-infrastructure-design.md) — proposed agent controls, measurement procedure and review decisions.
 - [HIL implementation plan](docs/hil-implementation-plan.md) — milestones, dependencies, review gates and acceptance evidence.
